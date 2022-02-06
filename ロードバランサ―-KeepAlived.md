@@ -186,8 +186,19 @@ LoopBackインターフェイスを作成する。
 `[root@LB1 ~] systemctl enable keepalived`
 
 
+## 動作確認
 次のコマンドでActiveになってるか確認。
 
 ` [root@LB1 ~] systemctl is-active keepalived`
 
 起動時のログは /vat/log/message に出力されるので うまく動かない時はそのログを見る
+
+`[root@localhost ~]# ipvsadm -l`
+
+    IP Virtual Server version 1.2.1 (size=4096)
+    Prot LocalAddress:Port Scheduler Flags
+      -> RemoteAddress:Port           Forward Weight ActiveConn InActConn
+    TCP  localhost.localdomain:ftp rr persistent 50
+      -> 192.168.0.161:ftp            Route   1      0          0
+    TCP  localhost.localdomain:http rr
+      -> 192.168.0.161:http           Route   1      1          0
