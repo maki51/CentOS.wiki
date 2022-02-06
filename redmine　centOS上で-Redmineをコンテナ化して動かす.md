@@ -172,6 +172,7 @@ docker-compose.ymlを作成
 
 docker-compose.ymlに以下を記述
 ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
     Default
     version: '3.8'
     services:
@@ -189,7 +190,6 @@ docker-compose.ymlに以下を記述
         depends_on:
         - redmine-db
         restart: always
-        
     redmine-db:
         image: mariadb
         container_name: redmine-db
