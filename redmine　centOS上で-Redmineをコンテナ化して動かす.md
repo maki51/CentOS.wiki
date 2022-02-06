@@ -2,14 +2,14 @@
 https://docs.docker.com/engine/install/centos/
 
 
-Uninstall old versions
+## Uninstall old versions
 Older versions of Docker were called docker or docker-engine. If these are installed, uninstall them, along with associated dependencies.
 
     #  sudo yum remove docker docker-client docker-client-latest docker-common docker-latest docker-latest-logrotate  docker-logrotate docker-engine
 
 
 
-Installation methods
+## Installation methods
 Set up the repository
 Install the yum-utils package (which provides the yum-config-manager utility) and set up the stable repository.
 
@@ -21,7 +21,7 @@ Install the yum-utils package (which provides the yum-config-manager utility) an
 
 
 
-Install Docker Engine
+## Install Docker Engine
 Install the latest version of Docker Engine and containerd, or go to the next step to install a specific version:
 
     # sudo yum install docker-ce docker-ce-cli containerd.io
@@ -157,7 +157,7 @@ Test the installation.
 
 
 **************************************************
-DockerでRedmineを構築する方法
+### DockerでRedmineを構築する方法
 https://glodia.jp/blog/11799/
 
 
@@ -204,7 +204,7 @@ docker-compose.ymlに以下を記述
         restart: always
 ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
 
-Redmineのコンテナを起動
+## Redmineのコンテナを起動
 ※docker-compose.ymlファイルがあるディレクトリ上で実行してください。
     # docker-compose up -d
 
@@ -241,18 +241,19 @@ Redmineのコンテナを起動
     Digest: sha256:5a153104369447326023037d367a0643931b1d541c854a5ac733b738a32b6e63
     Status: Downloaded newer image for redmine:latest
 
-
 ～～ここまで実行結果～～
 
 
 
 
-起動確認
+## 起動確認
+
     # docker-compose ps
-    ～～実行結果～～
+
+～～実行結果～～
     redmine      /docker-entrypoint.sh rail ...   Up      0.0.0.0:3000->3000/tcp,:::3000->3000/tcp
     redmine-db   docker-entrypoint.sh mysql ...   Up      0.0.0.0:3306->3306/tcp,:::3306->3306/tcp
-    ～～ここまで実行結果～～
+～～ここまで実行結果～～
 
 
 起動が確認できれば、Remineコンテナの構築は完了です。
