@@ -193,6 +193,8 @@ LoopBackインターフェイスを作成する。
 
 起動時のログは /vat/log/message に出力されるので うまく動かない時はそのログを見る
 
+keepalived.conf　で設定したポートで待ち受けしているか確認
+
 `[root@localhost ~]# ipvsadm -l`
 
     IP Virtual Server version 1.2.1 (size=4096)
