@@ -209,6 +209,7 @@ docker-compose.ymlに以下を記述
     # docker-compose up -d
 
 ～～実行結果～～
+
     Creating network "redmine_default" with the default driver
     Pulling redmine-db (mariadb:)...
     latest: Pulling from library/mariadb
